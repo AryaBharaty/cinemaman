@@ -1,0 +1,3 @@
+module.exports=[33445,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(71701);a.n(d("[project]/Desktop/My personal files/MoinWebsite/moin-cinema/node_modules/next/dist/client/components/builtin/global-error.js <module evaluation>"))},5849,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(71701);a.n(d("[project]/Desktop/My personal files/MoinWebsite/moin-cinema/node_modules/next/dist/client/components/builtin/global-error.js"))},96354,a=>{"use strict";a.i(33445);var b=a.i(5849);a.n(b)},32858,a=>{a.n(a.i(96354))}];
+
+//# sourceMappingURL=0gx4_next_dist_client_components_builtin_global-error_0eddcdu.js.map

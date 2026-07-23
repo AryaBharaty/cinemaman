@@ -1,0 +1,13 @@
+var R=require("../../chunks/ssr/[turbopack]_runtime.js")("server/app/_not-found/page.js")
+R.c("server/chunks/ssr/[root-of-the-server]__09jnh6y._.js")
+R.c("server/chunks/ssr/0gx4_16v7ykz._.js")
+R.c("server/chunks/ssr/0gx4_next_dist_esm_build_templates_app-page_0c2xfvs.js")
+R.c("server/chunks/ssr/[root-of-the-server]__1p8aw88._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0k0r0j9._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__0qzna-0._.js")
+R.c("server/chunks/ssr/0gx4_next_dist_client_components_0c97-oc._.js")
+R.c("server/chunks/ssr/0gx4_next_dist_client_components_builtin_forbidden_1i3pnai.js")
+R.c("server/chunks/ssr/0gx4_next_dist_client_components_builtin_unauthorized_0ah0u_h.js")
+R.c("server/chunks/ssr/09xv_moin-cinema__next-internal_server_app__not-found_page_actions_0t-4jzj.js")
+R.m(26375)
+module.exports=R.m(26375).exports
